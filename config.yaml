@@ -1,0 +1,36 @@
+# Hierarchical Clustering Configuration File
+
+# Input/Output Settings
+data:
+  input_file: "data.xlsx"
+  outcome_column: "binary"
+  output_directory: "results"
+
+# Clustering Parameters
+clustering:
+  metrics:
+    - "braycurtis"
+    - "euclidean"
+  
+  methods:
+    - "complete"
+    - "single"
+    - "average"
+  
+  n_clusters: 2
+
+# Visualization Settings
+visualization:
+  figure_dpi: 300
+  clustermap_size: [10, 10]
+  dendrogram_size: [12, 8]
+  color_map:
+    0: "blue"
+    1: "red"
+
+# Output Settings
+output:
+  save_clustermaps: true
+  save_dendrogram: true
+  save_results_excel: true
+  save_reordered_data: true
